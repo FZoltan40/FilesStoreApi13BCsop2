@@ -1,4 +1,6 @@
 
+using FileStoreApi.Models;
+using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
 namespace FileStoreApi
@@ -8,6 +10,11 @@ namespace FileStoreApi
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
+            builder.Services.AddDbContext<FilestoreContext>(options =>
+            {
+                options.UseMySQL(builder.Configuration.GetConnectionString("Mysql")!);
+            });
 
             // Add services to the container.
 

@@ -138,3 +138,4 @@ C:\Users\zoli\Desktop\2026_2027\13BCsop2\Backend\FileStoreApi\FileStoreApi\obj\D
 C:\Users\zoli\Desktop\2026_2027\13BCsop2\Backend\FileStoreApi\FileStoreApi\obj\Debug\net10.0\FileStoreApi.pdb
 C:\Users\zoli\Desktop\2026_2027\13BCsop2\Backend\FileStoreApi\FileStoreApi\obj\Debug\net10.0\FileStoreApi.genruntimeconfig.cache
 C:\Users\zoli\Desktop\2026_2027\13BCsop2\Backend\FileStoreApi\FileStoreApi\obj\Debug\net10.0\ref\FileStoreApi.dll
+C:\Users\zoli\Desktop\2026_2027\13BCsop2\Backend\FileStoreApi\FileStoreApi\obj\Debug\net10.0\FileStoreApi.sourcelink.json
